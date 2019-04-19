@@ -1,5 +1,11 @@
 # Welcome to the org.ASUX wiki!
 
+Contents:
+- Link for Windows users
+- Quick Simple Start
+- Examples
+- Javadocs
+
 ## Windows users!
 Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
 [Click here](https://github.com/org-asux/org-ASUX.github.io/wiki/Welcome-Windows-Users) for simple-to-use instructions - to setup your windows laptop, to run this project.
@@ -25,6 +31,10 @@ That's it.
 For the 1st time, the command in step 4 will download everything it needs (all of the Java-compiled-code securely from Maven Central-Repo, if you have Maven, or .. .. via Github/AWS <b>insecurely</b>).
 
 Go to the [Org Home page], to see nice examples of what command-line options to use (in step 7 above)
+
+# Examples
+
+See separate Wiki page for [Examples](https://github.com/org-asux/org-ASUX.github.io/wiki/Examples) on <b>`node asux.js yaml ..`</b> commands
 
 # JavaDocs for the Java-code project
 
