@@ -1,7 +1,7 @@
 # Welcome to the org.ASUX wiki!
 
 ## Windows users!
-Are you a Windows user, who is barely familiar with Java, Maven and Git?<br>
+Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
 [Click here](https://github.com/org-asux/org-ASUX.github.io/wiki/Welcome-Windows-Users) for simple-to-use instructions - to setup your windows laptop, to run this project.
 
 # Quick Simple Start!
