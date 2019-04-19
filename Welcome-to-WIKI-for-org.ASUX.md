@@ -1,0 +1,33 @@
+# Welcome to the org.ASUX wiki!
+
+## Windows users!
+Are you a Windows user, who is barely familiar with Java, Maven and Git?<br>
+[Click here](https://github.com/org-asux/org-ASUX.github.io/wiki/Welcome-Windows-Users) for simple-to-use instructions - to setup your windows laptop, to run this project.
+
+# Quick Simple Start!
+### Downloads Required
+- (Must have) <b>`OpenJDK`</b> .. .. or Oracle's official `Java 9` (or Oracle's `Java 11` or higher)
+- (Must have) <b>`Git`</b> ([https://git-scm.com/downloads](https://git-scm.com/downloads))
+### Optional Downloads
+- (Your preference) <b>/bin/sh</b> - versus - <b>`Node.JS`</b>
+- (Your preference) <b>`Maven`</b> .. .. so you can better trust the code you are going to run<br>(as compiled java-code/JARs can be pulled from Maven Central-Repo)
+
+### Setup steps
+1. <b>`git clone https://github.com/org-asux/org.ASUX.git`</b> 
+2. <b>`cd org.ASUX`</b>
+3. <b>`npm install -g commander request sync-request`</b>
+4. based on your preferences:
+    - (Node.JS) <b>`node asux.js .. .. .. ..</b>`
+    - (/bin/sh) <b>`./asux .. .. ..</b>`
+
+That's it.
+
+For the 1st time, the command in step 4 will download everything it needs (all of the Java-compiled-code securely from Maven Central-Repo, if you have Maven, or .. .. via Github/AWS <b>insecurely</b>).
+
+Go to the [Org Home page], to see nice examples of what command-line options to use (in step 7 above)
+
+# JavaDocs for the Java-code project
+
+[Javadocs](https://github.com/org-asux/org-ASUX.github.io/blob/master/docs/javadocs/org.ASUX.yaml/index.html) for org.ASUX.yaml Java project.
+
+-end-
