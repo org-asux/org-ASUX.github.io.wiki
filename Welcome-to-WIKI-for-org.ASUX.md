@@ -1,10 +1,12 @@
 # Welcome to the org.ASUX wiki!
 
-Contents:
-- Link for Windows users
-- Quick Simple Start
-- Examples
-- Javadocs
+# Contents:
+- <b><a href="#user-content-windows-users">Link for Windows users</a></b>
+- <b><a href="#user-content-quick-simple-start">Quick Simple Start</a></b>
+- <b><a href="#user-content-examples">Examples</a></b>
+- <b><a href="#user-content-javadocs-for-the-java-code-project">Javadocs</a></b>
+
+____________________________________________________________________
 
 ## Windows users!
 Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
