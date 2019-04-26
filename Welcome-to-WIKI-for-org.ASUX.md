@@ -38,10 +38,11 @@ Go to the [Org Home page], to see nice examples of what command-line options to 
 
 # Examples
 
-See separate Wiki page for [Examples](https://github.com/org-asux/org-ASUX.github.io/wiki/Examples) on <b>`node asux.js yaml ..`</b> commands
+See separate Wiki page for YAML commands @ [https://github.com/org-asux/org-ASUX.github.io/wiki/YAML-Command-line-Examples](https://github.com/org-asux/org-ASUX.github.io/wiki/YAML-Command-line-Examples)
+<br>- - for all <b>`node asux.js yaml ..`</b> commands
 
 # JavaDocs for the Java-code project
 
-[Javadocs](https://github.com/org-asux/org-ASUX.github.io/blob/master/docs/javadocs/org.ASUX.yaml/index.html) for org.ASUX.yaml Java project.
+[Javadocs](https://github.com/org-asux/org-ASUX.github.io/blob/master/docs/javadocs/org.ASUX.yaml/index.html) for org.ASUX.yaml Java project.. which contains all the processing logic.
 
 -end-
