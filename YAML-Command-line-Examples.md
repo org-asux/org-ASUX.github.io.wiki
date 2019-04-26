@@ -2,7 +2,7 @@
 
 ### Page Contents:
 - YAML-Path RegExp Patterns
-- Examples - yaml READ/QUERY
+- Examples - [yaml READ/QUERY](#user-content-read-or-query-yaml-files)
 - Examples - yaml LIST
 - Examples - yaml REPLACE ..
 - Examples - yaml MACRO ..
