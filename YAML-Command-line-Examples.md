@@ -2,8 +2,9 @@
 
 ### Page Contents:
 - YAML-Path RegExp Patterns
-- Examples - [yaml READ/QUERY](#user-content-read-or-query-yaml-files)
-- Examples - [yaml LIST](#user-content-delete-entries-within-yaml-files-based-on-pattern)
+- Examples - [yaml READ/QUERY ..](#user-content-read-or-query-yaml-files)
+- Examples - [yaml LIST ..](#list-all-matching-keysrhs-of-yaml-files)
+- Examples - [yaml DELETE ..](#user-content-delete-entries-within-yaml-files-based-on-pattern)
 - Examples - [yaml REPLACE ..](#user-content-replace-entries-within-yaml-files)
 - Examples - [yaml MACRO ..](#user-content-substitute-or-evaluate-macro-expressions-in-yaml)
 - Examples - [yaml batch ..](#user-content-run-a-batch-of-yaml-commands)
