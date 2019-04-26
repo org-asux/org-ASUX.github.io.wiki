@@ -12,6 +12,10 @@ ____________________________________________________________________
 Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
 [Click here](https://github.com/org-asux/org-ASUX.github.io/wiki/Welcome-Windows-Users) for simple-to-use instructions - to setup your windows laptop, to run this project.
 
+&nbsp;
+
+&nbsp;
+
 # Quick Simple Start!
 ### Downloads Required
 - (Must have) <b>`OpenJDK`</b> .. .. or Oracle's official `Java 9` (or Oracle's `Java 11` or higher)
@@ -22,19 +26,26 @@ Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
 - (Your preference) <b>`Maven`</b> .. .. so you can better trust the code you are going to run<br>(as compiled java-code/JARs can be pulled from Maven Central-Repo)
 
 ### Setup steps
-1. <b>`git clone https://github.com/org-asux/org.ASUX.git`</b> 
-2. <b>`cd org.ASUX`</b>
-3. based on your preferences (`/bin/sh` versus `Node.js`):
+1. <b>`mkdir ~/github`</b>
+2. <b>`cd ~/github`</b>
+3. <b>`git clone https://github.com/org-asux/org.ASUX.git`</b> 
+4. <b>`cd org.ASUX`</b>
+5. based on your preferences (`/bin/sh` versus `Node.js`):
     - (/bin/sh) <b>`./asux .. .. ..`</b>
     - (Node.JS)
         - <b>`npm install -g commander request sync-request`</b>
         - <b>`node asux.js .. .. .. ..`</b>
+6. You'll find it easier to add the folder containing `asux` or `asux.js` into your PATH.
+<br>otherwise your'll be starting all your commands like:
+<br>(Shell) &nbsp; `/long/path/where/org.ASUX/is/asux ..` or
+<br>(Node.js) &nbsp; `node /long/path/where/org.ASUX/is/asux.js ..`
+
+ATTENTION: I'm assuming Node.JS is preferred by everyone - over /bin/sh.
+<br>If you prefer prefer /bin/sh, then simply replace `node asux.js` with `asux` in the examples within this wiki.
 
 That's it.
 
-For the 1st time, the command in step 3 will download everything it needs (all of the Java-compiled-code securely from Maven Central-Repo, if you have Maven, or .. .. via Github/AWS <b>insecurely</b>).
-
-Go to the [Org Home page], to see nice examples of what command-line options to use (in step 7 above)
+For the 1st time, the command in step 5 will download everything it needs (all of the Java-compiled-code securely from Maven Central-Repo, if you have Maven, or .. .. via Github <b>insecurely</b>).
 
 # Examples
 
