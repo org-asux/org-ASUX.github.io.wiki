@@ -76,7 +76,6 @@ The file <code>$cwd/repltxt.yaml</code> should be a valid yaml.  That's is the O
 # substitute or evaluate MACRO expressions in YAML
 
 - `asux.js yaml macro /tmp/props.txt --inputfile /tmp/input.yaml -o /tmp/out.yaml`
-<br>(Apologies: For now, provide any junk value to `--yamlpath` for `macro` command also.  Need to improve code, so that, `--yamlpath` is required ONLY for all other commands)
      - All variable-expressions in `input.yaml` file should be `${ASUX::XYZABC}`<br>The `props.txt` file should have an entry like: `XYZABC=somethingsomething`<br>Any other expression WITHOUT the `ASUX::` PREFIX are left untouched
      - EXAMPLE contents of `/tmp/props.txt` and  `/tmp/input.yaml` are below.
 
