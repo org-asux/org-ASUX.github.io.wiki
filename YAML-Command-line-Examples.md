@@ -3,11 +3,10 @@
 ### Page Contents:
 - YAML-Path RegExp Patterns
 - Examples - [yaml READ/QUERY](#user-content-read-or-query-yaml-files)
-- Examples - yaml LIST
-- Examples - yaml REPLACE ..
-- Examples - yaml MACRO ..
-- Examples - yaml batch ..
-- Examples - yaml aws cfn ..
+- Examples - [yaml LIST](#user-content-delete-entries-within-yaml-files-based-on-pattern)
+- Examples - [yaml REPLACE ..](#user-content-replace-entries-within-yaml-files)
+- Examples - [yaml MACRO ..](#user-content-substitute-or-evaluate-macro-expressions-in-yaml)
+- Examples - [yaml batch ..](#user-content-run-a-batch-of-yaml-commands)
 
 -------------------------------
 # Quick Examples and Key points
