@@ -37,8 +37,8 @@ Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
         - <b>`node asux.js .. .. .. ..`</b>
 6. You'll find it easier to add the folder containing `asux` or `asux.js` into your PATH.
 <br>otherwise your'll be starting all your commands like:
-<br>(Shell) &nbsp; `/long/path/where/org.ASUX/is/asux ..` or
-<br>(Node.js) &nbsp; `node /long/path/where/org.ASUX/is/asux.js ..`
+<br>(Shell) &nbsp; `~/github/org.ASUX/asux ..` or
+<br>(Node.js) &nbsp; `node ~/github/org.ASUX/asux.js ..`
 
 ATTENTION: I'm assuming Node.JS is preferred by everyone - over /bin/sh.
 <br>If you prefer prefer /bin/sh, then simply replace `node asux.js` with `asux` in the examples within this wiki.
