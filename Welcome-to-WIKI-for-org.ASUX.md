@@ -21,10 +21,11 @@ Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
 ### Downloads Required
 - (Must have) <b>`OpenJDK`</b> .. .. or Oracle's official `Java 9` (or Oracle's `Java 11` or higher)
 - (Must have) <b>`Git`</b> ([https://git-scm.com/downloads](https://git-scm.com/downloads))
-- (Your preference) `/bin/sh` - versus - <b>`Node.JS`</b>
+- (Your preference) `/bin/sh` - versus - <b>`Node.JS`v 11+</b>
+Note: You can run `./install` on an AWS EC2 AMZN-Linux2 instance, to get everything you need.
 
 ### Optional Downloads
-- (Your preference) <b>`Maven`</b> .. .. so you can better trust the code you are going to run<br>(as compiled java-code/JARs can be pulled from Maven Central-Repo)
+- (Your preference) <b>`Maven`</b> .. .. so you can trust the code you will run<br>(FYI: Only if you use MAVEN, then.. Compiled java-code(a.k.a JARs) will be securely pulled from Maven Central-Repository)
 
 ### Setup steps
 1. <b>`mkdir ~/github`</b>
@@ -32,17 +33,18 @@ Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
 3. <b>`git clone https://github.com/org-asux/org.ASUX.git`</b> 
 4. <b>`cd org.ASUX`</b>
 5. based on your preferences (`/bin/sh` versus `Node.js`):
-    - (/bin/sh) <b>`./asux .. .. ..`</b>
+    - (/bin/sh) <b>`./asux.sh .. .. ..`</b>
     - (Node.JS)
-        - <b>`npm install -g commander request sync-request`</b>
+        - <b>`npm install -g commander`</b>
         - <b>`node asux.js .. .. .. ..`</b>
+        - <b>`node asux .. .. .. ..`</b> (Note: .js suffix is not required)
 6. You'll find it easier to add the folder containing `asux` or `asux.js` into your PATH.
 <br>otherwise your'll be starting all your commands like:
 <br>(Shell) &nbsp; `~/github/org.ASUX/asux ..` or
 <br>(Node.js) &nbsp; `node ~/github/org.ASUX/asux.js ..`
 
 ATTENTION: I'm assuming Node.JS is preferred by everyone - over /bin/sh.
-<br>If you prefer prefer /bin/sh, then simply replace `node asux.js` with `asux` in the examples within this wiki.
+<br>If you hate Node/Javascript and ONLY prefer /bin/sh, then simply replace `node asux.js` with `asux.sh` in the examples within this wiki.
 
 That's it.
 
