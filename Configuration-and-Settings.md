@@ -1,4 +1,4 @@
-# Configuration Command
+# Command to change confirmation
 Note: You must be IN the `org.ASUX` folder (which is created when you download the `org.ASUX` project,
 
 | Configuration-Command  | Explanation |
