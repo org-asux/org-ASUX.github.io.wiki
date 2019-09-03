@@ -19,36 +19,38 @@ Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
 
 # Quick Simple Start!
 ### Downloads Required
-- (Must have) <b>`OpenJDK`</b> .. .. or Oracle's official `Java 9` (or Oracle's `Java 11` or higher)
+- (Must have) <b>`OpenJDK`</b> .. .. or OpenJDK `Java 8` (or even Oracle's `Java 11`+)
 - (Must have) <b>`Git`</b> ([https://git-scm.com/downloads](https://git-scm.com/downloads))
-- (Your preference) `/bin/sh` - versus - <b>`Node.JS`v 11+</b>
-Note: You can run `./install` on an AWS EC2 AMZN-Linux2 instance, to get everything you need.
+- (Your preference) `/bin/sh` - versus - <b>`Node.JS`v 10+</b><br>
+Note: You can run `./install` on an AWS EC2 AMZN-Linux2 instance, to find out what's missing.
 
 ### Optional Downloads
-- (Your preference) <b>`Maven`</b> .. .. so you can trust the code you will run<br>(FYI: Only if you use MAVEN, then.. Compiled java-code(a.k.a JARs) will be securely pulled from Maven Central-Repository)
+- (Your preference) <b>`Maven`</b> .. .. so you can trust the code you will run<br>(FYI: Only if you use MAVEN, then.. Compiled java-code(a.k.a JARs) will be securely pulled from the reputed Maven Central-Repository)
 
 ### Setup steps
-1. <b>`mkdir ~/github`</b>
-2. <b>`cd ~/github`</b>
-3. <b>`git clone https://github.com/org-asux/org.ASUX.git`</b> 
-4. <b>`cd org.ASUX`</b>
-5. based on your preferences (`/bin/sh` versus `Node.js`):
+1. <b>`git clone https://github.com/org-asux/org.ASUX.git`</b> 
+2. <b>`cd org.ASUX`</b>
+3. Do an "install" as: <b>`./install`</b>
+   <br>Not really any "installation".. Just, checks to see if the software will run, with the right versions
+   <br>Please pay attention to the messages (from <em>./install</em> command)!
+4. based on your preferences (`/bin/sh` versus `Node.js`):
     - (/bin/sh) <b>`./asux.sh .. .. ..`</b>
     - (Node.JS)
         - <b>`npm install -g commander`</b>
+             <br>Run the above command only once!!  This script <em>could</em> do it on your behalf.. but, NOT a good practice!  Finally, based on your O/S, you may have to PREFIX the above entire-command with `sudo `
         - <b>`node asux.js .. .. .. ..`</b>
-        - <b>`node asux .. .. .. ..`</b> (Note: .js suffix is not required)
-6. You'll find it easier to add the folder containing `asux` or `asux.js` into your PATH.
-<br>otherwise your'll be starting all your commands like:
-<br>(Shell) &nbsp; `~/github/org.ASUX/asux ..` or
-<br>(Node.js) &nbsp; `node ~/github/org.ASUX/asux.js ..`
+        - <b>`node asux .. .. .. ..`</b> (Note: A simpler alternative, where `.js` suffix is not required)
+4. You'll find it easier to add the folder containing `asux` or `asux.js` into your PATH.
+<br>otherwise your'll be starting ALL your commands like:
+<br>(Node.js) &nbsp; `node ~/org.ASUX/asux ..` or
+<br>(Shell) &nbsp; `~/org.ASUX/asux.sh ..`
 
 ATTENTION: I'm assuming Node.JS is preferred by everyone - over /bin/sh.
 <br>If you hate Node/Javascript and ONLY prefer /bin/sh, then simply replace `node asux.js` with `asux.sh` in the examples within this wiki.
 
 That's it.
 
-For the 1st time, the command in step 5 will download everything it needs (all of the Java-compiled-code securely from Maven Central-Repo, if you have Maven, or .. .. via Github <b>insecurely</b>).
+For the 1st time, the command in step 4 will download everything it needs (all of the Java-compiled-code securely from Maven Central-Repo, if you have Maven, .. or .. .. via Github <b>insecurely</b>, if No Maven).
 
 # Examples
 
@@ -57,6 +59,11 @@ See separate Wiki page for YAML commands @ [https://github.com/org-asux/org-ASUX
 
 # JavaDocs for the Java-code project
 
-[Javadocs](https://github.com/org-asux/org-ASUX.github.io/blob/master/docs/javadocs/org.ASUX.yaml/index.html) for org.ASUX.yaml Java project.. which contains all the processing logic.
+[org.ASUX.common](https://www.javadoc.io/doc/org.asux/common/1.1 )
+
+[org.ASUX.YAML](https://www.javadoc.io/doc/org.asux/yaml/1.0 )
+
+[org.ASUX.YAML.NodeImpl](https://www.javadoc.io/doc/org.asux/yaml.nodeimpl/1.0 )
+
 
 -end-
