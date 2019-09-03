@@ -1,3 +1,9 @@
+
+# org.ASUX (Topmost Project)
+|  org.ASUX (Topmost) |
+| --- |
+| <b>Version 1.0 - 2019-08-30</b><p>This v1.0 is Ready for Prime-Time.  The project has been thoroughly tested and enhanced over all of 2018 & 2019.<p></p>It is now slimmer, with new org.ASUX.POM (for Java/Maven Parent-POM.xml).</p><p>The project's bin/scripts are now quite stable.   Testing-folder-structure is stable.</p><p>Future-looking statement: This project may evolve in directions currently unknown, simply because this is the "entry-point" for all org-ASUX GitHub projects.</p> |
+
 # org.ASUX.common
 |  org.ASUX.common |
 | --- |
