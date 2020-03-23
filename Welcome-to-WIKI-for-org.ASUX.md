@@ -27,30 +27,20 @@ Note: You can run `./install` on an AWS EC2 AMZN-Linux2 instance, to find out wh
 ### Optional Downloads
 - (Your preference) <b>`Maven`</b> .. .. so you can trust the code you will run<br>(FYI: Only if you use MAVEN, then.. Compiled java-code(a.k.a JARs) will be securely pulled from the reputed Maven Central-Repository)
 
-### Setup steps
-1. <b>`git clone https://github.com/org-asux/org.ASUX.git`</b> 
-2. <b>`cd org.ASUX`</b>
-3. Do an "install" as: <b>`./install`</b>
-   <br>Not really any "installation".. Just, checks to see if the software will run, with the right versions
-   <br>Please pay attention to the messages (from <em>./install</em> command)!
-4. based on your preferences (`/bin/sh` versus `Node.js`):
-    - (/bin/sh) <b>`./asux.sh .. .. ..`</b>
-    - (Node.JS)
-        - <b>`npm install -g commander`</b>
-             <br>Run the above command only once!!  This script <em>could</em> do it on your behalf.. but, NOT a good practice!  Finally, based on your O/S, you may have to PREFIX the above entire-command with `sudo `
-        - <b>`node asux.js .. .. .. ..`</b>
-        - <b>`node asux .. .. .. ..`</b> (Note: A simpler alternative, where `.js` suffix is not required)
-4. You'll find it easier to add the folder containing `asux` or `asux.js` into your PATH.
-<br>otherwise your'll be starting ALL your commands like:
-<br>(Node.js) &nbsp; `node ~/org.ASUX/asux ..` or
-<br>(Shell) &nbsp; `~/org.ASUX/asux.sh ..`
+## Installation
+2 ways.. ..  #1 using '<b>NPM</b>' (Node Package Manager).  #2 using '<b>Git</b>'.
 
-ATTENTION: I'm assuming Node.JS is preferred by everyone - over /bin/sh.
-<br>If you hate Node/Javascript and ONLY prefer /bin/sh, then simply replace `node asux.js` with `asux.sh` in the examples within this wiki.
+### Way No.1 (NPM)
+npm install -g @asux.org/cli-npm
 
-That's it.
+### Way No.2 (Git)
+Download and Install Git (`https://git-scm.com/downloads`)
+`cd
+git  clone    https://github.com/org-asux/org.ASUX.git
+cd   org.ASUX
+./install`
 
-For the 1st time, the command in step 4 will download everything it needs (all of the Java-compiled-code securely from Maven Central-Repo, if you have Maven, .. or .. .. via Github <b>insecurely</b>, if No Maven).
+Note: Examples below assume you've chosen Way #1(NPM), so  `asux` command in examples below will work for you.  But, for Way #2(Git), you have to use  `asux.js` instead (and you must ensure you have allowed `./install` in step 5, to configure the path for you).
 
 # Examples
 
