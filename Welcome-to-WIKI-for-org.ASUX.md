@@ -34,11 +34,12 @@ Note: You can run `./install` on an AWS EC2 AMZN-Linux2 instance, to find out wh
 `npm install -g @asux.org/cli-npm`
 
 ### Way No.2 (Git)
-Download and Install Git (`https://git-scm.com/downloads`)
-`cd
-git  clone    https://github.com/org-asux/org.ASUX.git
-cd   org.ASUX
-./install`
+Download and Install Git [https://git-scm.com/downloads](https://git-scm.com/downloads)
+
+`cd`
+`git  clone    https://github.com/org-asux/org.ASUX.git`
+`cd   org.ASUX`
+`./install`
 
 Note: Examples below assume you've chosen Way #1(NPM), so  `asux` command in examples below will work for you.  But, for Way #2(Git), you have to use  `asux.js` instead (and you must ensure you have allowed `./install` in step 5, to configure the path for you).
 
