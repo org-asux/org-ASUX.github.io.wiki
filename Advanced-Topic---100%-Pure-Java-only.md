@@ -23,8 +23,9 @@ Warning: This library needs an underlying YAML implementation (one of the 2 belo
 
 ## How to Read/projection YAML
 - Code to copy (incl. java-import statements) is in CmdInvoker.java in Java-Package org.ASUX.YAML.NodeImpl in org.ASUX.NodeImpl project.
-  - Look inside processCommand() method, starting the line # 178 (switch statement).
-  - To pass “command-line” options to the Java logic, see line 164 & the PoJo class: org.ASUX.yaml.CmdLineArgs
+  - Look inside `processCommand()` method, starting the line # 178 (`switch` statement).
+  - To pass “command-line” options to the Java logic, see line 164 & the PoJo class: `org.ASUX.yaml.CmdLineArgs`
+
 `org.yaml.snakeyaml.nodes.Node inputNode =` .. .. // see getDataFromReference() method
 `NodeTools nodetools = (NodeTools) super.getYAMLImplementation();`<br>
 `ReadYamlEntry readcmd = new ReadYamlEntry( verbose, showStats` /* boolean */`, nodetools.getDumperOptions() );`<br>
