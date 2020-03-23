@@ -3,9 +3,9 @@
 
 ## Maven Build - very simple!
 `<dependency>`<br>
-	`<groupId>org.asux</groupId>`<br>
-	`<artifactId>yaml.nodeimpl</artifactId>`<br>
-	`<version>1.x</version>`<br>
+`	<groupId>org.asux</groupId>`<br>
+`	<artifactId>yaml.nodeimpl</artifactId>`<br>
+`	<version>1.x</version>`<br>
 `</dependency>`<br>
 
 ## Code Base
