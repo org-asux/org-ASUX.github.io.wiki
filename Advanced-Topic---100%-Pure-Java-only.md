@@ -2,11 +2,11 @@
 - The real functionality is 100% in Java only
 
 ## Maven Build - very simple!
-`<dependency>`
-	`<groupId>org.asux</groupId>`
-	`<artifactId>yaml.nodeimpl</artifactId>`
-	`<version>1.x</version>`
-`</dependency>`
+`<dependency>`<br>
+	`<groupId>org.asux</groupId>`<br>
+	`<artifactId>yaml.nodeimpl</artifactId>`<br>
+	`<version>1.x</version>`<br>
+`</dependency>`<br>
 
 ## Code Base
 All YAML functionality is within 5 GitHub/Maven-Central Projects
@@ -34,4 +34,5 @@ Warning: This library needs an underlying YAML implementation (one of the 2 belo
 
 ### How to Update/Modify YAML
 See full details (incl. java-import statements) `@ CmdInvoker.java` in Java-Package `org.ASUX.YAML.NodeImpl` in `org.ASUX.YAML.NodeImpl` project.
+
 Look inside `processCommand()` method, starting the line # 178 (`switch` statement).
