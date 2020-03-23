@@ -4,4 +4,4 @@ In 100% Java mode, then .. Use the "`--collectionsImpl`"  command-line option,  
 
 FYI: `CollectionsImpl` is based on `java.util.Map`, and leverages EsotericSoftware.com's YAMLBEANS library.
 
-Attention: `CollectionsImpl` requires Java-classes in your path, to handle ‘`!`’ ‘`&`’  and other special characters in YAML-files.
+Attention: `CollectionsImpl` requires Java-classes in your path, to handle `!` &nbsp;nbsp;  `&`  and other special characters in YAML-files.
