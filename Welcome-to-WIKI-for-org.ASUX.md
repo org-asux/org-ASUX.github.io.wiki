@@ -20,10 +20,9 @@ Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
 # Quick Simple Start!
 ### Downloads Required
 - (Must have) <b>`OpenJDK`</b> .. .. or OpenJDK `Java 8` (or even Oracle's `Java 11`+)
-### Optional Downloads
-- (Optional/Recommended) <b>`Git`</b> ([https://git-scm.com/downloads](https://git-scm.com/downloads))
+- (Recommended) <b>`Git`</b> ([https://git-scm.com/downloads](https://git-scm.com/downloads))
   - Do Not like / Do Not want command-line GIT?   See [LINK](https://github.com/org-asux/org-ASUX.github.io/wiki/Advanced-Topic:--No-Internet.--No-Maven.--No-Git.)
-- (Your preference) <b>`Maven`</b> .. .. so you can trust the code you will run<br>(FYI: Only if you use MAVEN, then.. Compiled java-code(a.k.a JARs) will be securely pulled from the reputed Maven Central-Repository)
+- (Recommended) <b>`Maven`</b> .. .. so you can trust the code you will run<br>(FYI: Only if you use MAVEN, then.. Compiled java-code(a.k.a JARs) will be securely pulled from the reputed Maven Central-Repository)
   - Do Not like / Do Not want command-line GIT?   See [LINK](https://github.com/org-asux/org-ASUX.github.io/wiki/Advanced-Topic:--No-Internet.--No-Maven.--No-Git.)
 
 # Installation
