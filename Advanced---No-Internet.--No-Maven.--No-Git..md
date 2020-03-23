@@ -1,4 +1,4 @@
-Do you want to take tarball of entire org.ASUX project to Planet “Kamino” where you live alone?
+Do you want to take tarball of entire org.ASUX project to Planet “[https://www.starwars.com/databank/kamino](Kamino)” where you live alone?
 Sure!  From the top-folder of the untar-ed folders, run the command<br>
 	`$ cd ~/.asux.org`<br>
 	`$ ./install --no-internet --no-maven --uberjar`<br>
