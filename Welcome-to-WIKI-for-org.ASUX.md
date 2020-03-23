@@ -27,11 +27,11 @@ Note: You can run `./install` on an AWS EC2 AMZN-Linux2 instance, to find out wh
 ### Optional Downloads
 - (Your preference) <b>`Maven`</b> .. .. so you can trust the code you will run<br>(FYI: Only if you use MAVEN, then.. Compiled java-code(a.k.a JARs) will be securely pulled from the reputed Maven Central-Repository)
 
-## Installation
+# Installation
 2 ways.. ..  #1 using '<b>NPM</b>' (Node Package Manager).  #2 using '<b>Git</b>'.
 
 ### Way No.1 (NPM)
-npm install -g @asux.org/cli-npm
+`npm install -g @asux.org/cli-npm`
 
 ### Way No.2 (Git)
 Download and Install Git (`https://git-scm.com/downloads`)
