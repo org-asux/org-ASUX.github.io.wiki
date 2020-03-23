@@ -1,5 +1,5 @@
 Do you want to take tarball of entire org.ASUX project to Planet “Kamino” where you live alone?
-Sure!  From the top-folder of the untar-ed folders, run the command
+Sure!  From the top-folder of the untar-ed folders, run the command<br>
 	`$ cd ~/.asux.org`<br>
 	`$ ./install --no-internet --no-maven --uberjar`<br>
 To undo the above (as you can guess):  `./install --internet --maven --no-uberjar`
