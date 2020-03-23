@@ -2,7 +2,6 @@
 
 # Contents:
 - <b><a href="https://groups.google.com/forum/#!forum/asuxorg">Get Help / SUPPORT (Google Groups)</a></b>
-- <b><a href="#user-content-windows-users">Link for Windows users</a></b>
 - <b><a href="#user-content-quick-simple-start">Quick Simple Start</a></b>
 - <b><a href="https://github.com/org-asux/org-ASUX.github.io/wiki/Examples">Examples</a></b>
 - <b><a href="#user-content-javadocs-for-the-java-code-project">Javadocs</a></b>
