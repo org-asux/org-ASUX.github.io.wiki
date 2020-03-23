@@ -20,12 +20,11 @@ Are you a Windows user, who is barely familiar with Java, Node.JS and Git?<br>
 # Quick Simple Start!
 ### Downloads Required
 - (Must have) <b>`OpenJDK`</b> .. .. or OpenJDK `Java 8` (or even Oracle's `Java 11`+)
-- (Must have) <b>`Git`</b> ([https://git-scm.com/downloads](https://git-scm.com/downloads))
-- (Your preference) `/bin/sh` - versus - <b>`Node.JS`v 10+</b><br>
-Note: You can run `./install` on an AWS EC2 AMZN-Linux2 instance, to find out what's missing.
-
 ### Optional Downloads
+- (Optional/Recommended) <b>`Git`</b> ([https://git-scm.com/downloads](https://git-scm.com/downloads))
+  - Do Not like / Do Not want command-line GIT?   See LINK.
 - (Your preference) <b>`Maven`</b> .. .. so you can trust the code you will run<br>(FYI: Only if you use MAVEN, then.. Compiled java-code(a.k.a JARs) will be securely pulled from the reputed Maven Central-Repository)
+  - Do Not like / Do Not want command-line GIT?   See LINK.
 
 # Installation
 2 ways.. ..  #1 using '<b>NPM</b>' (Node Package Manager).  #2 using '<b>Git</b>'.
