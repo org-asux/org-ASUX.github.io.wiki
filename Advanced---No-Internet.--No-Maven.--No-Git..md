@@ -7,4 +7,4 @@ To undo the above (as you can guess):  `./install --internet --maven --no-uberja
 If you choose Not to use Maven, you need to trust what Git downloaded for you.
 The JARs used are in lib/. folder.
 
-If you do Not want to use “command-line Git”, execute the same ./install command above.
+<b>If you do Not want to use “command-line Git or Maven”, execute the same `./install` command above.</b>
