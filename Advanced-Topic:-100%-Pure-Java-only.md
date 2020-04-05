@@ -22,7 +22,10 @@ Warning: This library needs an underlying YAML implementation (one of the 2 belo
   -  (Optional) <b>org.ASUX.CollectionsImpl</b> - this is useful ONLY if the YAML is SIMPLE. (Specifically: No special-characters in YAML-files, like “!” or “@“, etc.. ). This uses com/esotericsoftware/yamlbeans
 
 ## How to Read/projection YAML
-- Code to copy (incl. java-import statements) is in CmdInvoker.java in Java-Package org.ASUX.YAML.NodeImpl in org.ASUX.NodeImpl project.
+2 ways: (1) Using JSON as a surrogate for command-line String ..and (2) Without JSON, use Java classes.
+
+### No-JSON.  Java POJOs
+Code to copy (incl. java-import statements) is in CmdInvoker.java in Java-Package org.ASUX.YAML.NodeImpl in org.ASUX.NodeImpl project.
   - Look inside `processCommand()` method, starting the line # 178 (`switch` statement).
   - To pass “command-line” options to the Java logic, see line 164 & the PoJo class: `org.ASUX.yaml.CmdLineArgs`
 
@@ -32,7 +35,50 @@ Warning: This library needs an underlying YAML implementation (one of the 2 belo
 `readcmd.searchYamlForPattern( inputNode, “/my/**/yaml/*/path”,  "/" `/* yamlPatternDelimiter */` );`<br>
 `org.yaml.snakeyaml.nodes.Node outputStr = readcmd.getOutput();`
 
-### How to Update/Modify YAML
+#### How to Update/Modify YAML
+The above "reads" YAML.  To Delete, Replace, Insert or run Macros.. .. 
 See full details (incl. java-import statements) `@ CmdInvoker.java` in Java-Package `org.ASUX.YAML.NodeImpl` in `org.ASUX.YAML.NodeImpl` project.
 
 Look inside `processCommand()` method, starting the line # 178 (`switch` statement).
+
+### Using JSON as a substitute for Command-line String
+
+`String cmdAsJsonString = "{`<br>
+    `cmdEnum: 'READ',`<br>
+    `inputfile: '/tmp/i.yaml',`<br>
+    `outputfile: '/user/me/project/newJson.json',`<br>
+    `quoteType: "\"",`<br>
+`}";`
+
+`org.ASUX.yaml.CmdLineArgsCommon cmdObj = org.ASUX.yaml.JSONTools.toCmdLineArgs( false, cmdAsJsonString );`<br>
+`org.ASUX.yaml.Cmd.go( cmdObj );`
+
+NOTE: For single quote, replace last line above with `quoteType: "'"`.  No no-quotes at all, use `quoteType: "none"`.  For "Folded" quotes, use `quoteType: ">"`, etc ..
+
+TIP: Want to read the JSON from a file, that has comments (*gasp*)?  It takes 
+
+Optional entries (for _ALL_ YAML-Commands) in the above JSON are:-
+
+`    YAMLLibrary: 'SnakeYAML',`
+    `verbose: false,`
+    `showStats: false,`
+    `offline: false`
+
+
+Optional entry (for READ YAML-Command) is:-
+
+`    projectionPath: '..'`
+
+Optional entry (for INSERT & REPLACE YAML-Commands) is:-
+
+`    insertFilePath: '/user/me/inputs/newJson.json'`
+
+MACRO YAML-Command has a mandatory entry:
+
+`    propertiesFilePath: '/user/me/properties/KVPairs.txt'`
+
+BATCH YAML-Command has a mandatory entry:
+
+`    batchFilePath: '/user/me/properties/ScriptWithMultipleYAMLCommands.txt'`
+
+--End of Pg--
