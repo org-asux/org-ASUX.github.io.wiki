@@ -8,27 +8,16 @@
 &nbsp;&nbsp;&nbsp;&nbsp;`	<version>1.x</version>`<br>
 `</dependency>`<br>
 
-## Code Base
-All YAML functionality is within 5 GitHub/Maven-Central Projects
-  -  <b>org.ASUX.pom</b> - contains the parent POM files.  Nothing more
-  -  <b>org.ASUX.common</b> - contains 19 small but highly-refactored/denormalized utility-classes, used across other ASUX projects. Over time, I expect to replace most of this with Apache project code (which does not exist today).
-  -  <b>org.ASUX.YAML</b> - the primary library with 8 implementation classes, 2 ENUM clases, 8 “Cmd-line” POJO classes.
-Warning: This library needs an underlying YAML implementation (one of the 2 below)
-  -  <b>org.ASUX.NodeImpl</b> - this contains subclass-implementation of org.ASUX.YAML abstract classes. This uses org.yaml.snakeyaml (www.yaml.org)
-  -  <b>org.ASUX.language.ANTLR4</b> - this contains just 3 “grammer+parsing” classes. Rest of the Java-code is auto-generated from the .g4 “language-definition” configuration files.
-     -  `MyYAMLParserVisitor.java`
-     -  `MyErrorListener.java`
-     -  `MyYAMLParserListener.java`
-  -  (Optional) <b>org.ASUX.CollectionsImpl</b> - this is useful ONLY if the YAML is SIMPLE. (Specifically: No special-characters in YAML-files, like “!” or “@“, etc.. ). This uses com/esotericsoftware/yamlbeans
-
-## How to Read/projection YAML
+## How to Query/projection YAML
 2 ways: (1) Using JSON as a surrogate for command-line String ..and (2) Without JSON, use Java classes.
 
 ### No JSON!  Use only Java POJO
-Code to copy (incl. java-import statements) is in  [CmdInvoker.java](https://github.com/org-asux/org.ASUX.YAML.NodeImpl/blob/master/src/main/java/org/ASUX/YAML/NodeImpl/CmdInvoker.java) in Java-Package org.ASUX.YAML.NodeImpl within the [org.ASUX.YAML.NodeImpl](https://github.com/org-asux/org.ASUX.YAML.NodeImpl) project.
+Code to copy (incl. java-import statements) is in  [CmdInvoker.java](https://github.com/org-asux/org.ASUX.YAML.NodeImpl/blob/master/src/main/java/org/ASUX/YAML/NodeImpl/CmdInvoker.java) in Java-Package `org.ASUX.YAML.NodeImpl` within the [org.ASUX.YAML.NodeImpl](https://github.com/org-asux/org.ASUX.YAML.NodeImpl) project.
   - You need the PoJo class: `org.ASUX.yaml.CmdLineArgsCommon` and its subclasses (for each command)
   - Look inside `processCommand()` method, starting the line # 152 (Beginning of `switch` statement).
   - To pass “command-line” options to the Java logic, see line 164 & 
+
+Example: For Querying YAML..
 
 `org.yaml.snakeyaml.nodes.Node inputNode =` .. .. // see getDataFromReference() method<br>
 `NodeTools nodetools = (NodeTools) super.getYAMLImplementation();`<br>
@@ -36,9 +25,8 @@ Code to copy (incl. java-import statements) is in  [CmdInvoker.java](https://g
 `readcmd.searchYamlForPattern( inputNode, “/my/**/yaml/*/path”,  "/" `/* yamlPatternDelimiter */` );`<br>
 `org.yaml.snakeyaml.nodes.Node outputStr = readcmd.getOutput();`
 
-#### How to Update/Modify YAML
 The above "reads" YAML.  To Delete, Replace, Insert or run Macros.. .. 
-See full details (incl. java-import statements) `@ CmdInvoker.java` in Java-Package `org.ASUX.YAML.NodeImpl` in `org.ASUX.YAML.NodeImpl` project.
+See full details (incl. java-import statements) within [CmdInvoker.java](https://github.com/org-asux/org.ASUX.YAML.NodeImpl/blob/master/src/main/java/org/ASUX/YAML/NodeImpl/CmdInvoker.java) in Java-Package `org.ASUX.YAML.NodeImpl` within the [org.ASUX.YAML.NodeImpl](https://github.com/org-asux/org.ASUX.YAML.NodeImpl) project.
 
 Look inside `processCommand()` method, starting the line # 178 (`switch` statement).
 
@@ -87,5 +75,19 @@ MACRO YAML-Command has a mandatory entry:
 BATCH YAML-Command has a mandatory entry:
 
 `    batchFilePath: '/user/me/properties/ScriptWithMultipleYAMLCommands.txt'`
+
+## Code Base
+All YAML functionality is within 5 GitHub/Maven-Central Projects
+  -  <b>org.ASUX.pom</b> - contains the parent POM files.  Nothing more
+  -  <b>org.ASUX.common</b> - contains 19 small but highly-refactored/denormalized utility-classes, used across other ASUX projects. Over time, I expect to replace most of this with Apache project code (which does not exist today).
+  -  <b>org.ASUX.YAML</b> - the primary library with 8 implementation classes, 2 ENUM clases, 8 “Cmd-line” POJO classes.
+Warning: This library needs an underlying YAML implementation (one of the 2 below)
+  -  <b>org.ASUX.NodeImpl</b> - this contains subclass-implementation of org.ASUX.YAML abstract classes. This uses org.yaml.snakeyaml (www.yaml.org)
+  -  <b>org.ASUX.language.ANTLR4</b> - this contains just 3 “grammer+parsing” classes. Rest of the Java-code is auto-generated from the .g4 “language-definition” configuration files.
+     -  `MyYAMLParserVisitor.java`
+     -  `MyErrorListener.java`
+     -  `MyYAMLParserListener.java`
+  -  (Optional) <b>org.ASUX.CollectionsImpl</b> - this is useful ONLY if the YAML is SIMPLE. (Specifically: No special-characters in YAML-files, like “!” or “@“, etc.. ). This uses com/esotericsoftware/yamlbeans
+
 
 --End of Pg--
