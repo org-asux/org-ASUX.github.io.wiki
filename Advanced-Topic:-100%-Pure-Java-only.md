@@ -25,7 +25,7 @@ Warning: This library needs an underlying YAML implementation (one of the 2 belo
 2 ways: (1) Using JSON as a surrogate for command-line String ..and (2) Without JSON, use Java classes.
 
 ### No-JSON.  Java POJOs
-Code to copy (incl. java-import statements) is in CmdInvoker.java in Java-Package org.ASUX.YAML.NodeImpl in org.ASUX.NodeImpl project.
+Code to copy (incl. java-import statements) is in  [CmdInvoker.java](https://github.com/org-asux/org.ASUX.YAML.NodeImpl/blob/master/src/main/java/org/ASUX/YAML/NodeImpl/CmdInvoker.java) in Java-Package org.ASUX.YAML.NodeImpl within the [org.ASUX.YAML.NodeImpl](https://github.com/org-asux/org.ASUX.YAML.NodeImpl) project.
   - Look inside `processCommand()` method, starting the line # 178 (`switch` statement).
   - To pass “command-line” options to the Java logic, see line 164 & the PoJo class: `org.ASUX.yaml.CmdLineArgs`
 
@@ -55,7 +55,12 @@ Look inside `processCommand()` method, starting the line # 178 (`switch` stateme
 
 NOTE: For single quote, replace last line above with `quoteType: "'"`.  No no-quotes at all, use `quoteType: "none"`.  For "Folded" quotes, use `quoteType: ">"`, etc ..
 
-TIP: Want to read the JSON from a file, that has comments (*gasp*)?  It takes 
+TIP: Want to read the JSON from a file, that has comments (*gasp*) !?  It takes just 4 lines of code!
+
+`final org.ASUX.common.ScriptFileScanner o = new org.ASUX.common.ScriptFileScanner( verbose );`<br>
+`o.openFile( args[ix], true, true );`<br>
+`final String jsonString = o.toString();`<br>
+`/* final CmdLineArgsCommon cmdLineArgsCommon = */ JSONTools.toCmdLineArgs( verbose, jsonString );`
 
 Optional entries (for _ALL_ YAML-Commands) in the above JSON are:-
 
