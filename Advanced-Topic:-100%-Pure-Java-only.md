@@ -11,8 +11,8 @@
 ## How to Query/projection YAML
 2 ways:
 
-(1) Using JSON as a surrogate for command-line String ..and
-(2) Without JSON, use Java classes.
+1. Using JSON as a surrogate for command-line String
+2. Without JSON, use Java classes.
 
 ### No JSON!  Use only Java POJO
 Code to copy (incl. java-import statements) is in  [CmdInvoker.java](https://github.com/org-asux/org.ASUX.YAML.NodeImpl/blob/master/src/main/java/org/ASUX/YAML/NodeImpl/CmdInvoker.java) in Java-Package `org.ASUX.YAML.NodeImpl` within the [org.ASUX.YAML.NodeImpl](https://github.com/org-asux/org.ASUX.YAML.NodeImpl) project.
