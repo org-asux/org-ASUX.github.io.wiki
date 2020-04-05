@@ -14,7 +14,7 @@
 1. Using JSON as a surrogate for command-line String
 2. Without JSON, use Java classes.
 
-### No JSON!  Use only Java POJO
+### (#1) No JSON!  Use only Java POJO
 Code to copy (incl. java-import statements) is in  [CmdInvoker.java](https://github.com/org-asux/org.ASUX.YAML.NodeImpl/blob/master/src/main/java/org/ASUX/YAML/NodeImpl/CmdInvoker.java) in Java-Package `org.ASUX.YAML.NodeImpl` within the [org.ASUX.YAML.NodeImpl](https://github.com/org-asux/org.ASUX.YAML.NodeImpl) project.
   - You need the PoJo class: `org.ASUX.yaml.CmdLineArgsCommon` and its subclasses (for each command)
   - Look inside `processCommand()` method, starting the line # 152 (Beginning of `switch` statement).
@@ -33,7 +33,7 @@ See full details (incl. java-import statements) within [CmdInvoker.java](https:/
 
 Look inside `processCommand()` method, starting the line # 178 (`switch` statement).
 
-### Using JSON as a substitute for Command-line String
+### (#2) Using JSON as a substitute for Command-line String
 
 `String cmdAsJsonString = "{`<br>
     `cmdEnum: 'READ',`<br>
