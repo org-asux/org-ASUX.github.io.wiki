@@ -24,7 +24,7 @@ Warning: This library needs an underlying YAML implementation (one of the 2 belo
 ## How to Read/projection YAML
 2 ways: (1) Using JSON as a surrogate for command-line String ..and (2) Without JSON, use Java classes.
 
-### No-JSON.  Java POJOs
+### No JSON!  Use only Java POJO
 Code to copy (incl. java-import statements) is in  [CmdInvoker.java](https://github.com/org-asux/org.ASUX.YAML.NodeImpl/blob/master/src/main/java/org/ASUX/YAML/NodeImpl/CmdInvoker.java) in Java-Package org.ASUX.YAML.NodeImpl within the [org.ASUX.YAML.NodeImpl](https://github.com/org-asux/org.ASUX.YAML.NodeImpl) project.
   - Look inside `processCommand()` method, starting the line # 178 (`switch` statement).
   - To pass “command-line” options to the Java logic, see line 164 & the PoJo class: `org.ASUX.yaml.CmdLineArgs`
