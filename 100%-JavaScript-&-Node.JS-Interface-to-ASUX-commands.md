@@ -9,9 +9,10 @@ There are 3 ways for a user to interact with the code.
     `cmdEnum: 'READ',`
     `inputfile: '/tmp/i.yaml',`
     `outputfile: '/user/me/project/newJson.json',`
-    `quoteType: 'single-quote',`
-
+    `quoteType: 'single-quote'`
 `};`
+`const asux = require('asux');`
+`asux( cmdAsJson );`
 
 Optional entries (for _ALL_ YAML-Commands) in the above JSON are:-
 
