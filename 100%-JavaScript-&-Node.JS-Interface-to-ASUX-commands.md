@@ -9,8 +9,10 @@ There are 3 ways for a user to interact with the code.
     `cmdEnum: 'READ',`<br>
     `inputfile: '/tmp/i.yaml',`<br>
     `outputfile: '/user/me/project/newJson.json',`<br>
-    `quoteType: 'single-quote'`<br>
+    `quoteType: "\"",`<br>
 `};`
+
+NOTE: For single quote, replace last line above with `quoteType: "'"`.  No no-quotes at all, use `quoteType: "none"`.  For "Folded" quotes, use `quoteType: ">"`, etc ..
 
 `const asux = require('asux');`<br>
 `asux( cmdAsJson );`
