@@ -26,12 +26,15 @@ Optional entry (for READ YAML-Command) is:-
 `    projectionPath: '..'`
 
 Optional entry (for INSERT & REPLACE YAML-Commands) is:-
+
 `    insertFilePath: '/user/me/inputs/newJson.json'`
 
 MACRO YAML-Command has a mandatory entry:
+
 `    propertiesFilePath: '/user/me/properties/KVPairs.txt'`
 
 BATCH YAML-Command has a mandatory entry:
+
 `    batchFilePath: '/user/me/properties/ScriptWithMultipleYAMLCommands.txt'`
 
 --End of Pg--
