@@ -60,7 +60,8 @@ TIP: Want to read the JSON from a file, that has comments (*gasp*) !?  It takes 
 `final org.ASUX.common.ScriptFileScanner o = new org.ASUX.common.ScriptFileScanner( verbose );`<br>
 `o.openFile( args[ix], true, true );`<br>
 `final String jsonString = o.toString();`<br>
-`/* final CmdLineArgsCommon cmdLineArgsCommon = */ JSONTools.toCmdLineArgs( verbose, jsonString );`
+`final CmdLineArgsCommon cmdObj = JSONTools.toCmdLineArgs( false, jsonString );`<br>
+`org.ASUX.yaml.Cmd.go( cmdObj );`
 
 Optional entries (for _ALL_ YAML-Commands) in the above JSON are:-
 
