@@ -5,6 +5,9 @@ There are 3 ways for a user to interact with the code.
 3. Via [100% Java only](https://github.com/org-asux/org-ASUX.github.io/wiki/Advanced-Topic:-100%25-Pure-Java-only) approach.
 
 
+`const asux = require('asux');`<br>
+`asux( cmdAsJson );`
+
 `const cmdAsJson = {`<br>
     `cmdEnum: 'READ',`<br>
     `inputfile: '/tmp/i.yaml',`<br>
@@ -13,9 +16,6 @@ There are 3 ways for a user to interact with the code.
 `};`
 
 NOTE: For single quote, replace last line above with `quoteType: "'"`.  No no-quotes at all, use `quoteType: "none"`.  For "Folded" quotes, use `quoteType: ">"`, etc ..
-
-`const asux = require('asux');`<br>
-`asux( cmdAsJson );`
 
 Optional entries (for _ALL_ YAML-Commands) in the above JSON are:-
 
