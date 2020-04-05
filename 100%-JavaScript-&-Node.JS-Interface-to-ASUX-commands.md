@@ -5,13 +5,14 @@ There are 3 ways for a user to interact with the code.
 3. Via [100% Java only](https://github.com/org-asux/org-ASUX.github.io/wiki/Advanced-Topic:-100%25-Pure-Java-only) approach.
 
 
-`const cmdAsJson = {`
-    `cmdEnum: 'READ',`
-    `inputfile: '/tmp/i.yaml',`
-    `outputfile: '/user/me/project/newJson.json',`
-    `quoteType: 'single-quote'`
+`const cmdAsJson = {`<br>
+    `cmdEnum: 'READ',`<br>
+    `inputfile: '/tmp/i.yaml',`<br>
+    `outputfile: '/user/me/project/newJson.json',`<br>
+    `quoteType: 'single-quote'`<br>
 `};`
-`const asux = require('asux');`
+
+`const asux = require('asux');`<br>
 `asux( cmdAsJson );`
 
 Optional entries (for _ALL_ YAML-Commands) in the above JSON are:-
