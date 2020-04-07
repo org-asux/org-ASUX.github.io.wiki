@@ -24,7 +24,8 @@ ____________________________________________________________________
 2 ways.. ..  #1 using '<b>NPM</b>' (Node Package Manager).  #2 using '<b>Git</b>'.
 
 ### Way No.1 (NPM)
-`npm install -g @asux.org/cli-npm`
+`npm install -g @asux.org/cli-npm`<br>
+`npm install -g commander@2.20.0`
 
 ### Way No.2 (Git)
 Download and Install Git [https://git-scm.com/downloads](https://git-scm.com/downloads)
