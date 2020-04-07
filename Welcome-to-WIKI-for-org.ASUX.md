@@ -26,7 +26,7 @@ ____________________________________________________________________
 ### Way No.1 (NPM)
 `npm install -g commander@2.20.0`<br>
 `npm install -g @asux.org/cli-npm`<br>
-`export NODE_PATH=``npm root -g`` `
+``export NODE_PATH=`npm root -g` ``
 
 ### Way No.2 (Git)
 Download and Install Git [https://git-scm.com/downloads](https://git-scm.com/downloads)
