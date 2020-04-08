@@ -15,7 +15,7 @@ ____________________________________________________________________
 # Quick Simple Start!
 ### Downloads Required
 - (Must have) <b>`OpenJDK`</b> .. .. or OpenJDK `Java 8` (or even Oracle's `Java 11`+)
-- (Recommended) <b>`Git`</b> ([https://git-scm.com/downloads](https://git-scm.com/downloads))
+- (Must have) <b>`Git`</b> ([https://git-scm.com/downloads](https://git-scm.com/downloads))
   - Do Not like / Do Not want command-line GIT?   See [LINK](https://github.com/org-asux/org-ASUX.github.io/wiki/Advanced-Topic:--No-Internet.--No-Maven.--No-Git.)
 
 # Installation
