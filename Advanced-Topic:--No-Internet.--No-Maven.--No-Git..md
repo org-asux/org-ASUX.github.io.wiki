@@ -1,7 +1,8 @@
 Do you want to take tarball of entire org.ASUX project to Planet “[Kamino](https://www.starwars.com/databank/kamino)” where you live alone?
-Sure!  From the top-folder of the untar-ed folders, run the command<br>
-	`$ cd ~/.asux.org`<br>
+Sure!  After you untar the folders, run the commands<br>
+	`$ cd org.ASUX`<br>
 	`$ ./install --no-internet --no-maven --uberjar`<br>
+	`$ ./install`<br>
 To undo the above (as you can guess):  `./install --internet --maven --no-uberjar`
 
 If you choose Not to use Maven, you need to trust what Git downloaded for you.
