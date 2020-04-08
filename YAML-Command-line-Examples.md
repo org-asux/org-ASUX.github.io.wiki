@@ -1,7 +1,7 @@
 # Examples
 
 ### Page Contents:
-- YAML-Path RegExp Patterns
+- About RegExp Patterns for YAML-Path
 - Examples - [yaml READ/QUERY ..](#user-content-read-or-query-yaml-files)
 - Examples - [yaml LIST ..](#list-all-matching-keysrhs-of-yaml-files)
 - Examples - [yaml DELETE ..](#user-content-delete-entries-within-yaml-files-based-on-pattern)
